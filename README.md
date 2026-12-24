@@ -17,7 +17,3 @@
 <p align="center">
   <a href="https://orhodev.github.io/Rekru/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-rekru-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/more-rekru-light.svg"><img src="./assets/more-rekru-dark.svg" width="48.5%" alt="Rekru: session scheduling and LFG bot for Discord."></picture></a>&nbsp;<a href="https://github.com/OrhoDev/Gitly-AnalyzerTool"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/more-gitly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/more-gitly-light.svg"><img src="./assets/more-gitly-dark.svg" width="48.5%" alt="Gitly: GitHub repo analyzer for stars, forks, and languages."></picture></a>
 </p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img src="./assets/stats-dark.svg" width="100%" alt="2,097 contributions in 2026. Python, TypeScript, JavaScript"></picture>
-</p>
