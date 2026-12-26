@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-stingyroute-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-stingyroute-light.svg"><img src="./assets/card-stingyroute-dark.svg" width="48.5%" alt="StingyRoute: local LLM proxy and cost router with free-first failover and daily spend caps. Private."></picture>&nbsp;<a href="https://github.com/OrhoDev/ElephantTavern"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-elephanttavern-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-elephanttavern-light.svg"><img src="./assets/card-elephanttavern-dark.svg" width="48.5%" alt="ElephantTavern: local AI roleplay app with a database for your world, characters, and inventory."></picture></a>
+  <a href="https://github.com/OrhoDev/stingyroute"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-stingyroute-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-stingyroute-light.svg"><img src="./assets/card-stingyroute-dark.svg" width="48.5%" alt="StingyRoute: local spend-control and cache-safe proxy for autonomous, computer-use, and coding agents."></picture></a>&nbsp;<a href="https://github.com/OrhoDev/ElephantTavern"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-elephanttavern-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-elephanttavern-light.svg"><img src="./assets/card-elephanttavern-dark.svg" width="48.5%" alt="ElephantTavern: local AI roleplay app with a database for your world, characters, and inventory."></picture></a>
 </p>
 
 <p align="center">
